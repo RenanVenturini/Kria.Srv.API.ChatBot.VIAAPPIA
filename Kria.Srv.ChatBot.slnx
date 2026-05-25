@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/VIAAPPIA/">
+    <Project Path="Chatbot.VIAAPPIA.Application/Chatbot.VIAAPPIA.Application.csproj" />
+    <Project Path="ChatBot.VIAAPPIA.Core/ChatBot.VIAAPPIA.Core.csproj" />
+    <Project Path="ChatBot.VIAAPPIA.Infrastructure/ChatBot.VIAAPPIA.Infrastructure.csproj" />
+  </Folder>
+  <Project Path="Kria.Srv.ChatBot/Kria.Srv.ChatBot.csproj" />
+</Solution>
