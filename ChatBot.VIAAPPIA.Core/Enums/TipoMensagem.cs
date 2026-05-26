@@ -1,4 +1,4 @@
-﻿namespace ChatBot.VIAAPPIA.Core.Enums;
+namespace ChatBot.VIAAPPIA.Core.Enums;
 
 public enum TipoMensagem
 {

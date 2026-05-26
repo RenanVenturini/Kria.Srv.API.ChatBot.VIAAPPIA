@@ -1,4 +1,4 @@
-﻿namespace ChatBot.VIAAPPIA.Core.Interface;
+namespace ChatBot.VIAAPPIA.Core.Interface;
 
 public interface IMessagingService
 {
